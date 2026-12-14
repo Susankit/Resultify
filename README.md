@@ -1,7 +1,4 @@
 # Resultify
-SPI &amp; CPI Calculator for academic performance tracking
-
-# Resultify
 
 An academic calculator to calculate Semester Performance Index (SPI)
 and Cumulative Performance Index (CPI).
